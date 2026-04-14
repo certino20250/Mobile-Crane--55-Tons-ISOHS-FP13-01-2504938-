@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle Certificate Verification</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  font-family:'Inter',sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+}
+
+/* Card */
+.container{
+  width:100%;
+  max-width:520px;
+  padding:30px 22px 40px;
+  text-align:center;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(14px);
+  border-radius:22px;
+  border:1px solid rgba(255,255,255,0.15);
+  box-shadow:0 25px 60px rgba(0,0,0,0.45);
+  animation:fadeUp .9s ease;
+}
+
+/* Logo */
+.brand img{
+  width:180px;
+  margin-bottom:12px;
+}
+
+/* Title */
+h1{
+  font-size:32px;
+  font-weight:800;
+  margin:10px 0 6px;
+}
+
+.subtitle{
+  font-size:14px;
+  color:#d0d0d0;
+  margin-bottom:22px;
+}
+
+/* Vehicle */
+.name{
+  font-size:17px;
+  background:rgba(255,255,255,0.08);
+  padding:12px;
+  border-radius:14px;
+}
+.name span{
+  font-weight:700;
+}
+
+/* Section */
+.section-title{
+  font-size:20px;
+  font-weight:700;
+  margin:26px 0 12px;
+}
+
+/* Badge */
+.check{
+  width:110px;
+  margin:14px auto;
+}
+
+/* Info */
+.info{
+  text-align:left;
+  margin-top:14px;
+}
+.row{
+  display:flex;
+  justify-content:space-between;
+  padding:12px 6px;
+  border-bottom:1px dashed rgba(255,255,255,0.15);
+  font-size:16px;
+}
+.row:last-child{
+  border-bottom:none;
+}
+.value{
+  color:#9effc2;
+  font-weight:700;
+}
+
+/* Button */
+.btn{
+  display:inline-block;
+  margin:26px 0 8px;
+  padding:14px 28px;
+  background:linear-gradient(135deg,#34c759,#2ecc71);
+  color:#000;
+  font-weight:800;
+  border-radius:16px;
+  text-decoration:none;
+  transition:.3s ease;
+  box-shadow:0 10px 30px rgba(46,204,113,.4);
+}
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 16px 40px rgba(46,204,113,.6);
+}
+
+/* Footer */
+footer{
+  margin-top:26px;
+  font-size:13px;
+  color:#cfcfcf;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+}
+footer img{
+  width:26px;
+  border-radius:50%;
+}
+
+/* Animation */
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LOGO -->
+  <a href="www.isohs.org" class="brand">
+    <img src="https://i.ibb.co/5hwgc1SH/IMG-20260330-210010-079.png" alt="ISOHS">
+  </a>
+
+  <!-- TITLE -->
+  <h1>Vehicle Certificate</h1>
+  <div class="subtitle">Digital Verification System</div>
+
+  <!-- VEHICLE -->
+  <div class="name">
+    Vehicle Type: <span>55 Tons Mobile Crane</span>
+  </div>
+
+  <!-- SECTION -->
+  <div class="section-title">Certificate Information</div>
+
+  <!-- CHECK ICON -->
+  <svg class="check" viewBox="0 0 120 120">
+    <path d="M60 6l18 10 20 4 4 20 10 20-10 20-4 20-20 4-18 10-18-10-20-4-4-20-10-20 10-20 4-20 20-4z" fill="#34c759"/>
+    <path d="M52 74L38 60l-6 6 20 20 38-38-6-6z" fill="#fff"/>
+  </svg>
+
+  <!-- INFO -->
+  <div class="info">
+    <div class="row">
+      <div>Certificate No.</div>
+      <div class="value">ISOHS-FP13-01-2504938 </div>
+    </div>
+    <div class="row">
+      <div>Inspection Date</div>
+      <div class="value">28 Jun 2025 </div>
+    </div>
+    <div class="row">
+      <div>Certificate Validity</div>
+      <div class="value">27 Jun 2026 </div>
+    </div>
+    <div class="row">
+      <div>Status</div>
+      <div class="value">PASS</div>
+    </div>
+  </div>
+
+  <!-- BUTTON -->
+  <a class="btn" href="https://od.lk/s/ODZfNzUwMjIwNjlf/Certificate%20CCFG%20Mobile%20Carne%2055T%20ISOHS-FP13-01-2504938%20%281%29.pdf" target="_blank">
+    View Original Certificate
+  </a>
+
+  <!-- FOOTER -->
+  <footer>
+    <img src="https://i.ibb.co/pTR5390/20250902-232920.png">
+    <span>© 2025 The Iraqi Society of Occupational Health and Safety</span>
+  </footer>
+
+</div>
+
+</body>
+</html>
